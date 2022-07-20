@@ -11,6 +11,6 @@ So, what are the rules I used? Well at first let's have a list of ship that are 
 * 1 XXXX-Ships
 
 You can place them everywhere on the board as explained [here]()
-##  Rules
+##  Placement
 # Deutsch
 *  [Regeln]()
