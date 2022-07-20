@@ -3,4 +3,4 @@ The Wiki is available in [Englisch](https://github.com/Livesi5e/Schiffe-Versenke
 ## English
 *  [Rules](https://github.com/Livesi5e/Schiffe-Versenken/wiki/English-rules)
 ## Deutsch
-*  [Regeln]
+*  [Regeln](https://github.com/Livesi5e/Schiffe-Versenken/wiki/German-Rules)
