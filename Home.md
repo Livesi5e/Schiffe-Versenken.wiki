@@ -38,3 +38,5 @@ This is the way to place a ship. So you need to provide the _origin_ and the **D
 * K - This Spot marks a hit
 # Deutsch
 *  [Regeln]()
+*  [Platzierung]()
+*  [Legende]()
