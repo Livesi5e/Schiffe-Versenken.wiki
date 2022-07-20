@@ -23,9 +23,9 @@ _D O O O X_
 
 The ship now builds up to the left
 
-_D O O X X_
-_D O X X X_
-_D X X X X_
+_D O O X X_ 
+_D O X X X_ 
+_D X X X X_ 
 
 This is the way to place a ship. So you need to provide the _origin_ and the **Direction** _D,4,_**Left**
 ##  Legend
