@@ -3,7 +3,7 @@ The Wiki is available in [Englisch](https://github.com/Livesi5e/Schiffe-Versenke
 # English
 * [Rules](https://github.com/Livesi5e/Schiffe-Versenken/wiki#rules)
 * [Placement](https://github.com/Livesi5e/Schiffe-Versenken/wiki#placement)
-* [Legend] (https://github.com/Livesi5e/Schiffe-Versenken/wiki#legend)
+* [Legend](https://github.com/Livesi5e/Schiffe-Versenken/wiki#legend)
 ## Rules
 So, what are the rules I used? Well at first let's have a list of ship that are available. We have
 * 4 X-Ships
