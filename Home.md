@@ -11,8 +11,11 @@ So, what are the rules I used? Well at first let's have a list of ship that are 
 * 2 XXX-Ships
 * 1 XXXX-Ships
 
-You can place them everywhere on the board as explained [here](https://github.com/Livesi5e/Schiffe-Versenken/wiki#placement). The most important rule is that you cant place any ships adjacent to other ships. 
+You can place them everywhere on the board as explained [here](https://github.com/Livesi5e/Schiffe-Versenken/wiki#placement). The most important rule is that you cant place any ships adjacent to other ships. After you placed all your ships the battlephase begins.
+In battle everyone shoots once. It doesn't matter if you've hit a ship or not. Maybe I'll change that later but maybe not. We'll see.
+And these are already all of the rules. Pretty simple.
 ##  Placement
+How do you place the ships down? The game needs three informations from you. The origin from the ship (x and y coordinate) and the direction in which the ship faces. 
 ##  Legend
 * O - (In blue) This Spot is free (Water)
 * O - (In dark Green) This Spot is next to a Ship and you cant place a Ship here
