@@ -40,3 +40,14 @@ This is the way to place a ship. So you need to provide the _origin_ and the **D
 *  [Regeln]()
 *  [Platzierung]()
 *  [Legende]()
+## Regeln
+Also, welche Regeln hab ich benutzt? Als erstes sind alle Schiffe in dieser Liste:
+* 4 X-Schiffe
+* 3 XX-Schiffe
+* 2 XXX-Schiffe
+* 1 XXXX-Schiffe
+
+Wie diese genau platziert werden, erkläre ich [hier](). Die wichtigste Regel beim platzieren ist, dass kein Schiff neben einem anderem platziert wird. Nachdem alle Schiffe platziert wurden, dann beginnt die Battlephase.
+Im Kampf schießt jeder einmal. Dabei ist es egal, ob ein Schiff getroffen wurde, oder nicht. Vielleicht mache ich das noch mal, vielleicht auch nicht. Das werden wir sehen.
+Und das sind alle Regeln. Relativ einfach.
+## Platzierung
