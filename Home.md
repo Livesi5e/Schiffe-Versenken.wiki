@@ -51,3 +51,4 @@ Wie diese genau platziert werden, erkläre ich [hier](). Die wichtigste Regel be
 Im Kampf schießt jeder einmal. Dabei ist es egal, ob ein Schiff getroffen wurde, oder nicht. Vielleicht mache ich das noch mal, vielleicht auch nicht. Das werden wir sehen.
 Und das sind alle Regeln. Relativ einfach.
 ## Platzierung
+Also, wie platziert man Schiffe?
