@@ -15,7 +15,7 @@ You can place them everywhere on the board as explained [here](https://github.co
 ##  Placement
 ##  Legend
 * O - This Spot is free (Water)
-* O(in dark green) - This Spot is next to a Ship and you cant place a Ship here
+* O - (In dark Green) This Spot is next to a Ship and you cant place a Ship here
 * X - This Spot is occupied with a ship
 * M - This Spot marks a missed shot
 * K - This Spot marks a hit
