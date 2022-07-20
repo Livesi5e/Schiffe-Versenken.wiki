@@ -1,6 +1,0 @@
-The Wiki is available in [Englisch](https://github.com/Livesi5e/Schiffe-Versenken/wiki/Schiffe-Versenken-Wiki#english) and [German](https://github.com/Livesi5e/Schiffe-Versenken/wiki/Schiffe-Versenken-Wiki#deutsch)
-
-## English
-*  Rules
-## Deutsch
-*  Regeln
